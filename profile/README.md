@@ -1,9 +1,12 @@
 # Slatebox
 
-**A free and open source team canvas for people and agents.** Draw diagrams, mind maps, smart
-boards and presentations together, live. Any agent joins the same slate over MCP and works next
-to you. Use it in the cloud at [app.slatebox.com](https://app.slatebox.com), or self-host the
-whole thing in one container with `npx slatebox install`. MIT licensed.
+**Slatebox is a free, open-source (MIT) team canvas for people and agents.** Draw diagrams, mind
+maps, smart boards and presentations together, live. Any agent joins the same slate over MCP and
+works next to you. Use it in the cloud at [app.slatebox.com](https://app.slatebox.com), or
+self-host the whole thing in one container with `npx slatebox install`. Everything is MIT
+licensed except the app's [`enterprise/`](https://github.com/Slatebox/slatebox/tree/main/enterprise)
+directory, which is under the source-available
+[Slatebox Enterprise License](https://github.com/Slatebox/slatebox/blob/main/enterprise/LICENSE).
 
 ## Main repositories
 
